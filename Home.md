@@ -1,6 +1,6 @@
 # How to use it
 With this tool you can easy add some logs in magento 2 in any place in code just by adding line:
-`\Alekseon\Logger\Logger::info($message, $fileNam);`
+`\Alekseon\Logger\Logger::info($message, $fileName);`
 
 * $message, can be any string 
 * $fileName, is optional, if its not provided then log file is: "alekseon.log"
